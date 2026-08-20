@@ -2,7 +2,13 @@
 
 > 将每张上传照片独立转译为一张 3:4 高级艺术海报：上半部保留真实摄影，下半部在暖白纸张留白中用艺术媒介重绘同一主体。
 
-[打开独立视觉主页](./index.html) · [阅读完整 Skill](./SKILL.md) · [返回 Swiss Poster Composer](https://hellsing198309-wq.github.io/swiss-poster-composer/)
+[打开独立视觉主页](https://hellsing198309-wq.github.io/fine-art-poster-translator/) · [阅读完整 Skill](./SKILL.md) · [返回 Swiss Poster Composer](https://hellsing198309-wq.github.io/swiss-poster-composer/)
+
+## 星野AI聚合网站
+
+需要更多 AI 工具与服务入口，请访问 **[xyhub666.com](https://xyhub666.com/)**。
+
+这是本 Skill 的独立平级仓库；Swiss Poster Composer 与 Fine Art Poster Translator 分别维护，互不嵌套。
 
 ## 适合什么
 
@@ -44,6 +50,27 @@
 | [HUMMINGBIRD](./assets/hummingbird-watercolor.png) | 蜂鸟与树枝 | 鸟的轮廓、羽毛色层、喙和枝条方向 |
 | [LAKE COUPLE](./assets/lake-couple-watercolor.png) | 湖边台阶与情侣 | 两人的姿态、湖面、松枝和岸边结构 |
 | [MUSICIAN](./assets/musician-watercolor.png) | 演奏者、弦乐器与圆形现场结构 | 人与乐器、鼓面 / 圆形构件、绳线和材质笔触 |
+
+### 样张预览
+
+<table>
+  <tr>
+    <td><a href="./assets/sunset-reflection-watercolor.png"><img src="./assets/sunset-reflection-watercolor.png" alt="SUNSET REFLECTION 水彩艺术海报样张" width="260"></a></td>
+    <td><a href="./assets/hummingbird-watercolor.png"><img src="./assets/hummingbird-watercolor.png" alt="HUMMINGBIRD 水彩艺术海报样张" width="260"></a></td>
+  </tr>
+  <tr>
+    <td align="center">SUNSET REFLECTION</td>
+    <td align="center">HUMMINGBIRD</td>
+  </tr>
+  <tr>
+    <td><a href="./assets/lake-couple-watercolor.png"><img src="./assets/lake-couple-watercolor.png" alt="LAKE COUPLE 水彩艺术海报样张" width="260"></a></td>
+    <td><a href="./assets/musician-watercolor.png"><img src="./assets/musician-watercolor.png" alt="MUSICIAN 水彩艺术海报样张" width="260"></a></td>
+  </tr>
+  <tr>
+    <td align="center">LAKE COUPLE</td>
+    <td align="center">MUSICIAN</td>
+  </tr>
+</table>
 
 ## 视觉判断标准
 
